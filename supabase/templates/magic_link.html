@@ -1,0 +1,13 @@
+<!-- Modello «Magic Link» di Supabase (Authentication → Emails → Magic Link). -->
+<div style="font-family: Arimo, Arial, Helvetica, sans-serif; color: #212121; max-width: 480px; margin: 0 auto; padding: 24px;">
+  <div style="display: inline-block; background: #E3FF00; color: #212121; font-weight: 700; font-size: 22px; width: 44px; height: 44px; line-height: 44px; text-align: center; border-radius: 10px;">P</div>
+  <h1 style="font-size: 22px; margin: 20px 0 8px;">Accedi a Pepitos Lead Hub</h1>
+  <p style="color: #5F646B; font-size: 16px; line-height: 1.5;">Tocca il pulsante per entrare. Il link vale 1 ora.</p>
+  <p style="margin: 24px 0;">
+    <a href="{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=email"
+       style="background: #E3FF00; color: #212121; font-weight: 700; font-size: 16px; text-decoration: none; padding: 14px 22px; border-radius: 10px; display: inline-block;">Entra nell'Hub</a>
+  </p>
+  <p style="color: #5F646B; font-size: 16px; line-height: 1.5;">Usi l'app installata sul telefono? Inserisci invece questo codice:</p>
+  <p style="font-size: 30px; font-weight: 700; letter-spacing: 6px; margin: 8px 0 24px;">{{ .Token }}</p>
+  <p style="color: #5F646B; font-size: 13px;">Se non hai chiesto tu l'accesso, ignora questa email.</p>
+</div>
