@@ -289,13 +289,19 @@ _Aggiornato: 17 dicembre 2026, fine Sprint 0._
 - PWA: manifest, icone segnaposto (quadrato `#E3FF00` con «P» `#212121`),
   icona Apple, colori della barra di stato.
 - Modelli email di Supabase Auth in italiano in `supabase/templates/`.
+- Vercel: progetto `pepitos-lead-hub` (team «jefebcn's projects»), collegato al
+  repo, ramo di produzione `main`. Produzione: https://pepitos-lead-hub.vercel.app
+  (pubblica, risponde; senza variabili Supabase mostra solo /login con l'avviso).
 
 **Da fare fuori dal codice (una volta)**
 
 - Creare il progetto Supabase di Pepitos, applicare la migrazione, disattivare
   le registrazioni libere, impostare Site URL e Redirect URLs, incollare i
   modelli email, invitare il primo utente (diventa admin). Passi in README.md.
-- Collegare il repo a Vercel e impostare le variabili d'ambiente.
+- Impostare in Vercel `NEXT_PUBLIC_SUPABASE_URL` e
+  `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, poi ripubblicare (Redeploy).
+- In Supabase usare `https://pepitos-lead-hub.vercel.app` come Site URL e
+  `https://pepitos-lead-hub.vercel.app/auth/confirm` tra i Redirect URLs.
 
 **Prossimi passi (Sprint 1)**
 
@@ -312,5 +318,8 @@ _Aggiornato: 17 dicembre 2026, fine Sprint 0._
 
 - Nessun service worker ancora: l'installazione funziona (Android e iOS), il
   funzionamento offline arriva nello Sprint 5.
+- Le funzioni Vercel girano in `iad1` (USA): quando Supabase sarà in UE,
+  impostare la regione `fra1` (Vercel → Settings → Functions) per ridurre la
+  latenza.
 - Vercel Hobby è solo per uso non commerciale: valutare il piano Pro per
   Pepitos.
