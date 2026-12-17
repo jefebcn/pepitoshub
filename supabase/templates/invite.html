@@ -1,0 +1,11 @@
+<!-- Modello «Invite user» di Supabase (Authentication → Emails → Invite user). -->
+<div style="font-family: Arimo, Arial, Helvetica, sans-serif; color: #212121; max-width: 480px; margin: 0 auto; padding: 24px;">
+  <div style="display: inline-block; background: #E3FF00; color: #212121; font-weight: 700; font-size: 22px; width: 44px; height: 44px; line-height: 44px; text-align: center; border-radius: 10px;">P</div>
+  <h1 style="font-size: 22px; margin: 20px 0 8px;">Sei nel team di Pepitos Lead Hub</h1>
+  <p style="color: #5F646B; font-size: 16px; line-height: 1.5;">Tocca il pulsante per accettare l'invito ed entrare.</p>
+  <p style="margin: 24px 0;">
+    <a href="{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=invite"
+       style="background: #E3FF00; color: #212121; font-weight: 700; font-size: 16px; text-decoration: none; padding: 14px 22px; border-radius: 10px; display: inline-block;">Accetta l'invito</a>
+  </p>
+  <p style="color: #5F646B; font-size: 13px;">Le volte successive accedi da {{ .SiteURL }}/login con la tua email.</p>
+</div>
